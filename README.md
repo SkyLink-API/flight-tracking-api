@@ -1,27 +1,13 @@
 # Flight Tracking API — Real-Time ADS-B Aircraft Positions
 
 [![RapidAPI](https://img.shields.io/badge/RapidAPI-SkyLink%20API-blue)](https://rapidapi.com/skylink-api-skylink-api-default/api/skylink-api)
-[![Free Tier](https://img.shields.io/badge/Free%20Tier-1%2C000%20req%2Fmo-green)](https://rapidapi.com/skylink-api-skylink-api-default/api/skylink-api)
+[![Free Trial](https://img.shields.io/badge/Free%20Trial-by%20application-green)](https://skylinkapi.com/apply/)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-Node.js-yellow)](https://nodejs.org/)
 
-> Track any aircraft on Earth in real-time. Live ADS-B positions updated every ~10 seconds. Filter by bounding box, callsign, ICAO24 hex, registration, altitude, and speed. Powers flight maps, airspace tools, and aviation dashboards.
+> Live positions for ADS-B-equipped aircraft from aggregated third-party sources, refreshed every few seconds. Coverage varies by region; aircraft without ADS-B do not appear. Filter by bounding box, callsign, ICAO24 hex, registration, altitude, and speed. Powers flight maps, airspace tools, and aviation dashboards.
 
-The **SkyLink Flight Tracking API** gives you direct access to a global ADS-B receiver network with over 15 million messages processed daily. It is one of the most complete free flight tracking API alternatives to OpenSky Network and FlightRadar24's developer API.
-
----
-
-## Why Use This API?
-
-| Feature | SkyLink | OpenSky | FlightRadar24 |
-|---|---|---|---|
-| Free tier | 1,000 req/mo | Rate-limited | No free tier |
-| Aircraft DB enrichment | 615,000+ records | No | No |
-| Aircraft photos | Yes | No | No |
-| Filter by airline | Yes | No | No |
-| Filter by altitude range | Yes | No | No |
-| JSON schema consistency | Yes | Partial | Yes |
-| Sub-second response (cached) | Yes | No | Yes |
+The **SkyLink Flight Tracking API** serves live ADS-B positions aggregated from third-party receiver networks, enriched with registration, type and operator data from SkyLink's aircraft database. Coverage is thinner over oceans and remote areas.
 
 ---
 
@@ -61,8 +47,8 @@ GET /v3/adsb/aircraft/statistics               # network statistics
 
 ## Quick Start
 
-### Get Your Free API Key
-Sign up at [RapidAPI — SkyLink API](https://rapidapi.com/skylink-api-skylink-api-default/api/skylink-api) — 1,000 free requests/month, no credit card required.
+### Get an API Key
+Subscribe to a paid plan on [RapidAPI — SkyLink API](https://rapidapi.com/skylink-api-skylink-api-default/api/skylink-api) or at [skylinkapi.com/pricing](https://skylinkapi.com/pricing/). A Free Trial (1,000 requests/month, personal non-commercial use) is available by application at [skylinkapi.com/apply](https://skylinkapi.com/apply/); it is not open signup.
 
 ### Python
 
@@ -183,16 +169,16 @@ curl -X GET "https://skylink-api.p.rapidapi.com/v3/adsb/aircraft/400BE3" \
 
 ## GitHub Topics
 
-`adsb` `flight-tracking` `aircraft-tracking` `aviation-api` `real-time` `opensky` `flightradar` `python` `javascript` `rest-api` `free-api` `ads-b`
+`adsb` `flight-tracking` `aircraft-tracking` `aviation-api` `real-time` `opensky` `flightradar` `python` `javascript` `rest-api` `ads-b`
 
 ---
 
 ## Part of SkyLink API — The All-In-One Aviation Data API
 
-All features are included in a single SkyLink API subscription. No juggling 5 different providers. One key, one schema, one bill.
+One key and one schema across the SkyLink endpoints. Some features, such as historical ADS-B and webhooks, are only on higher plans: see https://skylinkapi.com/pricing/.
 
 - **Website**: https://skylinkapi.com
 - **Full Docs**: https://skylinkapi.com/docs
 - **RapidAPI**: https://rapidapi.com/skylink-api-skylink-api-default/api/skylink-api
-- **Free Tier**: 1,000 requests/month — no credit card required
-- **Coverage**: Global ADS-B network, 15M+ messages/day, sub-100ms response
+- **Free Trial**: 1,000 requests/month, personal non-commercial use, by application at https://skylinkapi.com/apply/
+- **Coverage**: Live ADS-B positions from aggregated third-party sources; coverage varies by region and is thinner over oceans and remote areas
